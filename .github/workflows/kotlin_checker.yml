@@ -2,7 +2,7 @@ name: kotlin_checker
 on: [pull_request] # only PR will run
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v1
       - name: Setup ruby
